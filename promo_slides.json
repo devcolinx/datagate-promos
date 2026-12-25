@@ -1,6 +1,14 @@
 [
   {
     "tag": "GAME",
+    "title": "hjj",
+    "subtitle": "hjjk",
+    "accentHex": "#00E676",
+    "imageUrl": "https://raw.githubusercontent.com/devcolinx/datagate-promos/main/assets/banner_1798181633466.jpg",
+    "action": "SignalHijack"
+  },
+  {
+    "tag": "GAME",
     "title": "upgrade each gadgets",
     "subtitle": "More GSP more upgrade",
     "accentHex": "#00E636",
